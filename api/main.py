@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Optional
 
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
 from src.detecteurs import DetecteurUnifie, normaliser
@@ -32,6 +33,9 @@ app = FastAPI(title="QR-Shield API",
               description="Un lien ou une image de QR code : un seul module, un seul modèle. Rien n'est ouvert.")
 
 base = BaseMenaces(FICHIER_MENACES)
+# autorise la présentation HTML (ouverte depuis le PC) à appeler l'API locale pour la démo en direct
+app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["GET", "POST"], allow_headers=["*"])
+
 detecteur = DetecteurUnifie(DOSSIER_MODELES, FICHIER_REGISTRE, base)
 
 
