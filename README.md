@@ -59,7 +59,7 @@ Hypothèses : **H1** confirmée (XGBoost > baseline) · **H2** le lien caché es
 
 ### Avec Docker (recommandé)
 
-Prérequis : Docker Desktop. Les modèles entraînés (`models/`) sont fournis à part (trop lourds pour GitHub).
+Prérequis : Docker Desktop. Télécharger les modèles entraînés ([qr-shield-models.zip](https://github.com/ilyassboudrioua/qr-shield-mlops/releases/download/v1.0/qr-shield-models.zip), Release v1.0) et les décompresser dans un dossier `models/` à la racine du projet.
 
 ```bash
 docker compose up --build
@@ -103,6 +103,7 @@ python scripts/reentrainer.py --rapide            # duel champion / challenger (
 | `scripts/` | émetteur de QR codes signés, attaques simulées, réentraînement |
 | `registre/` | clés publiques des émetteurs officiels, liste Tranco des domaines populaires |
 | `archives/` | module fichiers (retiré du projet à la demande de l'enseignant) |
+| `docs/` | présentation interactive et rapport |
 
 ## Éthique et vie privée
 
