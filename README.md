@@ -3,7 +3,7 @@
 **Unified MLOps Framework for Real-Time Detection of Evasive Phishing URLs and QR Codes (Quishing)**
 
 Groupe 4 · Master MIAC · Module *Machine Learning pour la cybersécurité*
-Kamal Dafir · Youssef Yazidi · Ayman Annous · Abdellatif Dafiaa · Ilyass Boudrioua
+Ayman Annous · Ilyass Boudrioua · Abdellatif Dafiaa · Kamal Dafir · Youssef Yazidi
 
 ---
 
