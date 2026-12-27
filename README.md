@@ -40,7 +40,7 @@ et explique pourquoi. **Le lien n'est jamais ouvert.**
 
 ## Résultats (test, mesure unique)
 
-Données : PhreshPhish 2025 (liens) + Quishing Dataset (liens lus dans 9 987 QR codes), soit 113 539 liens après
+Données : PhreshPhish 2025 (liens) + Quishing Dataset (9 987 QR codes, dont 8 882 lisibles), soit 113 539 liens après
 normalisation, suppression des doublons et des fuites de domaines. Découpage par date (PhreshPhish) et par domaine (QR codes).
 
 | Modèle | Niveau | Recall | Précision | FPR | MCC |
